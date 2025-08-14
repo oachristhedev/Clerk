@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+
+/* -- ---------------------------------------------------------------- -- */
+/* Headers */
+/* -- ---------------------------------------------------------------- -- */
+h1 {
+  font-size: 72px;
+  font-weight: 600;
+  color: #de564b;
+}
+
+h2 {
+  font-size: 60px;
+  font-weight: 500;
+  color: #de564b;
+}
+
+h3 {
+  font-size: 48px;
+  font-weight: 500;
+}
+
+h4 {
+  font-size: 36px;
+  font-weight: 500;
+}
+
+h5 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+h6 {
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #de564b;
+}
+
+/* -- ---------------------------------------------------------------- -- */
+/* Paragraphs */
+/* -- ---------------------------------------------------------------- -- */
+p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #de564b;
+}
+
+/* -- ---------------------------------------------------------------- -- */
+button {
+  font-weight: 500;
+  font-size: 18px;
+  padding: 15px 42px;
+  width: auto;
+
+  color: #f1bd77;
+
+  display: flex;
+  gap: 15px;
+}
+/* -- ---------------------------------------------------------------- -- */
+/* Form Elements */
+/* -- ---------------------------------------------------------------- -- */
+input[type="text"],
+input[type="email"],
+textarea {
+  padding: 15px;
+  /* border: 1px solid hsl(0, 0%, 80%); */
+  font-size: 14px;
+}

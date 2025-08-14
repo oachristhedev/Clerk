@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html>
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Head -->
+  <!-- ---------------------------------------------------------------- -->
+
+  <head>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Meta -->
+    <!-- ---------------------------------------------------------------- -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="O. A. Chris" />
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Title -->
+    <!-- ---------------------------------------------------------------- -->
+    <title>Clerk</title>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Tailwind Script -->
+    <!-- ---------------------------------------------------------------- -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Font Awesome CDN -->
+    <!-- ---------------------------------------------------------------- -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Ionicons CDN -->
+    <!-- ---------------------------------------------------------------- -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <!-- ---------------------------------------------------------------- -->
+
+    <!-- ---------------------------------------------------------------- -->
+  </head>
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Body -->
+  <!-- ---------------------------------------------------------------- -->
+
+  <body class="bg-[#f1bd77]">
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Generic CSS   -->
+    <!-- ---------------------------------------------------------------- -->
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Navbar -->
+    <!-- ---------------------------------------------------------------- -->
+    <header class="fixed w-[100%] bg-[#252124] z-50">
+      <nav
+        class="max-w-[1440px] mx-auto flex justify-between items-center py-6"
+      >
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Logo -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="font-semibold text-[36px] text-[#de564b]">Clerk</div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Nav -->
+        <!-- ---------------------------------------------------------------- -->
+        <div
+        id="nav-links"
+          class="nav-links flex w-[42%] justify-between font-medium text-[#f1bd77]"
+        >
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Search -->
+        <!-- ---------------------------------------------------------------- -->
+        <ion-icon
+          name="search"
+          style="font-size: 30px"
+          class="text-[#de564b]"
+        ></ion-icon>
+        <!-- ---------------------------------------------------------------- -->
+      </nav>
+    </header>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Home -->
+    <!-- ------------------------[---------------------------------------- -->
+    <section id="home" class="bg-[#252124] py-[100px]">
+      <div class="flex h-[100vh] max-w-[1440px] mx-auto">
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Left Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="flex flex-col justify-center gap-6 w-[50%]">
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Header -->
+          <!-- ---------------------------------------------------------------- -->
+          <h2>
+            Lorem ipsum dolor sit
+            <br />
+            amet consectetur.
+          </h2>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Text -->
+          <!-- ---------------------------------------------------------------- -->
+          <p class="w-[80%] text-[#f1bd77]">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus
+            laboriosam atque nisi, commodi aperiam, molestias officia excepturi
+            consequatur ab nostrum, alias unde at nulla quo.
+          </p>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Buttons -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex gap-6 my-5">
+            <!-- ---------------------------------------------------------------- -->
+            <!-- Button 1 -->
+            <!-- ---------------------------------------------------------------- -->
+            <button
+              class="bg-[#de564b] text-[#f1bd77] flex justify-center items-center"
+            >
+              Get Started
+              <ion-icon
+                name="arrow-forward-outline"
+                style="font-size: 18px"
+              ></ion-icon>
+            </button>
+            <!-- ---------------------------------------------------------------- -->
+            <!-- Button 2 -->
+            <!-- ---------------------------------------------------------------- -->
+            <button class="flex justify-center items-center text-[#f1bd77]">
+              Contact Us
+              <ion-icon
+                name="call"
+                style="transform: rotate(-90deg)"
+              ></ion-icon>
+            </button>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Right Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="flex flex-col justify-center gap-6 w-[50%] relative">
+          <!-- Right-Rounded -->
+          <!-- ---------------------------------------------------------------- -->
+          <div
+            class="rounded-r-[1000px] h-[30%] w-[90%] bg-[#f1bd77] ml-auto"
+          ></div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Left-Rounded -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="rounded-l-[1000px] h-[30%] w-[90%] bg-[#f1bd77]"></div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Overlay - Card -->
+          <!-- ---------------------------------------------------------------- -->
+          <div
+            class="bg-[#de564b] rounded-[500px] shadow-lg h-[24%] w-[66%] p-20 mx-auto flex flex-col justify-center gap-3 absolute right-0 bottom-[72px]"
+          >
+            <!-- ---------------------------------------------------------------- -->
+            <p style="font-size: 16px" class="text-[#252124]">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere,
+              vero.
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+            <div class="flex gap-3 items-center">
+              <div class="bg-[#f1bd77] rounded-full w-[78px] h-[78px]"></div>
+              <div class="">
+                <h6 class="font-bold text-[#f1bd77]">Lindsay</h6>
+                <p class="text-[#252124]" style="font-weight: 500">Client</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+      </div>
+    </section>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Sponsors -->
+    <!-- ---------------------------------------------------------------- -->
+    <section class="w-[80vw] py-10 flex items-center justify-between mx-auto">
+      <img src="./assets/svg/ford-svgrepo-com.svg" alt="" />
+      <img src="./assets/svg/infiniti-svgrepo-com.svg" alt="" />
+      <img src="./assets/svg/jaguar-svgrepo-com.svg" alt="" />
+      <img src="./assets/svg/mclaren-alt-svgrepo-com.svg" alt="" />
+      <img src="./assets/svg/Rolls-Royce Motor Cars logo.svg" alt="" />
+    </section>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- ---------------------------------------------------------------- -->
+    <!-- About -->
+    <!-- ---------------------------------------------------------------- -->
+    <section id="about" class="py-[100px]">
+      <div class="flex max-w-[1440px] h-auto mx-auto">
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Left Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="flex flex-col justify-center gap-6 w-[50%]">
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Header -->
+          <!-- ---------------------------------------------------------------- -->
+          <h2 class="text-[#de564b]">Lorem ipsum</h2>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Text -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="about-text w-[80%] flex flex-col gap-6">
+            <p class="text-[#252124]">
+              Lorem <strong>ipsum dolor</strong>, sit amet consectetur
+              adipisicing elit. Totam, libero officiis saepe, <br />
+              cumque maxime molestias
+              <strong>consequatur tempore</strong> exercitationem voluptatum
+              quod, <br />
+              non aliquam reprehenderit nesciunt <strong>adipisci!</strong>
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              <strong>Lorem ipsum</strong> dolor sit amet consectetur
+              adipisicing elit facere in nisi.Omnis qui quae <br />
+              ullam eaque iste perferendis exercitationem.
+            </p>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Button -->
+          <!-- ---------------------------------------------------------------- -->
+          <div>
+            <button class="bg-[#de564b] flex justify-center items-center">
+              Get Quote
+              <ion-icon
+                name="arrow-forward-outline"
+                style="font-size: 18px"
+              ></ion-icon>
+            </button>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Right Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="w-[50%] flex flex-col justify-center items-center">
+          <div class="h-[70vh] w-[80%] bg-[#252124]"></div>
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+      </div>
+    </section>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Services -->
+    <!-- ---------------------------------------------------------------- -->
+    <section id="services" class="h-auto bg-[#252124] text-white py-[100px]">
+      <!-- ---------------------------------------------------------------- -->
+      <div
+        class="h-[100vh] flex flex-col my-5 max-w-[1440px] mx-auto items-center justify-center gap-6"
+      >
+        <!-- ---------------------------------------------------------------- -->
+        <h3 class="text-[#de564b]">
+          Lorem ipsum dolor <br />
+          sit amet consectetur.
+        </h3>
+        <!-- ---------------------------------------------------------------- -->
+        <div class="w-full grid grid-cols-3">
+          <div class="grid auto-rows-max max-h-fit">
+            <div class="grid place-items-center h-[400px]">
+              <img
+                src="assets/svg/Illustrations/undraw_engineering-team_13ax.svg"
+                alt=""
+              />
+            </div>
+            <!-- ---------------------------------------------------------------- -->
+            <div
+              class="p-9 max-h-fit text-center flex flex-col items-center gap-6"
+            >
+              <h4 class="text-[#de564b]">Some Service</h4>
+              <p class="text-[#f1bd77]">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. <br />
+                Illo veritatis deserunt, ullam corporis sunt reiciendis <br />
+                similique odio libero iure vitae!
+              </p>
+              <button
+                class="bg-[#de564b] w-fit flex justify-center items-center"
+              >
+                Read More
+                <ion-icon name="arrow-forward"></ion-icon>
+              </button>
+            </div>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <div class="grid auto-rows-max">
+            <div class="grid place-items-center h-[400px]">
+              <img
+                src="assets/svg/Illustrations/undraw_in-the-zone_07y7.svg"
+                alt=""
+              />
+            </div>
+            <div
+              class="p-9 max-h-fit text-center flex flex-col items-center gap-6"
+            >
+              <h4 class="text-[#de564b]">Some Service</h4>
+              <p class="text-[#f1bd77]">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. <br />
+                Illo veritatis deserunt, ullam corporis sunt reiciendis <br />
+                similique odio libero iure vitae!
+              </p>
+              <button
+                class="bg-[#de564b] w-fit flex justify-center items-center"
+              >
+                Read More
+                <ion-icon name="arrow-forward"></ion-icon>
+              </button>
+            </div>
+          </div>
+          <div class="grid auto-rows-max">
+            <div class="grid place-items-center h-[400px]">
+              <img
+                src="assets/svg/Illustrations/undraw_reading_c1xl.svg"
+                alt=""
+              />
+            </div>
+            <div
+              class="p-9 max-h-fit text-center flex flex-col items-center gap-6"
+            >
+              <h4 class="text-[#de564b]">Some Service</h4>
+              <p class="text-[#f1bd77]">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. <br />
+                Illo veritatis deserunt, ullam corporis sunt reiciendis <br />
+                similique odio libero iure vitae!
+              </p>
+              <button
+                class="bg-[#de564b] w-fit flex justify-center items-center"
+              >
+                Read More
+                <ion-icon name="arrow-forward"></ion-icon>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="bg-[#f1bd77] text-[#252124] w-full my-5 justify-center items-center gap-3"
+        >
+          Get Quote
+          <ion-icon
+            name="arrow-forward-outline"
+            style="font-size: 18px"
+          ></ion-icon>
+        </button>
+        <!--  ---------------------------------------------------------------- -->
+      </div>
+      <!--  ---------------------------------------------------------------- -->
+    </section>
+    <!--  ---------------------------------------------------------------- -->
+    <!-- Pages -->
+    <!-- ---------------------------------------------------------------- -->
+    <section class="h-auto py-[100px] bg-[#f1bd77]">
+      <!-- ---------------------------------------------------------------- -->
+      <div
+        class="py-[100px] max-h-fit max-w-[1440px] mx-auto flex flex-col gap-[60px]"
+      >
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Page Title -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="w-full flex justify-between items-end">
+          <!-- ---------------------------------------------------------------- -->
+          <h3 class="text-[#de564b]">
+            Lorem ipsum dolor <br />
+            sit amet.
+          </h3>
+          <!-- ---------------------------------------------------------------- -->
+          <p class="px-9 text-[#252124]">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo
+            veritatis deserunt, <br />
+            ullam corporis sunt reiciendis similique odio libero iure vitae!
+          </p>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- 6 Filled Cards -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="grid grid-cols-3 gap-6">
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 bg-[#252124] shadow-lg p-9">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-20 w-20 bg-[#f1bd77] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="text-[#de564b]">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#f1bd77]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 bg-[#252124] shadow-lg p-9">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-20 w-20 bg-[#f1bd77] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="text-[#de564b]">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#f1bd77]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 bg-[#252124] shadow-lg p-9">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-20 w-20 bg-[#f1bd77] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="text-[#de564b]">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#f1bd77]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 bg-[#252124] shadow-lg p-9">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-20 w-20 bg-[#f1bd77] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="text-[#de564b]">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#f1bd77]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 bg-[#252124] shadow-lg p-9">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-20 w-20 bg-[#f1bd77] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="text-[#de564b]">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#f1bd77]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 bg-[#252124] shadow-lg p-9">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-20 w-20 bg-[#f1bd77] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="text-[#de564b]">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#f1bd77]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- 3 Transparent Cards -->
+        <!-- ---------------------------------------------------------------- -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="grid grid-cols-3 gap-6">
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 border-b-2 border-[#252124]">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-12 w-12 bg-[#252124] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+            <button class="flex items-center px-0">
+              Read More
+              <ion-icon name="arrow-forward"></ion-icon>
+            </button>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 border-b-2 border-[#252124]">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-12 w-12 bg-[#252124] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+            <button class="flex items-center px-0">
+              Read More
+              <ion-icon name="arrow-forward"></ion-icon>
+            </button>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 border-b-2 border-[#252124]">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-12 w-12 bg-[#252124] rounded-full"></div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+            <button class="flex items-center px-0">
+              Read More
+              <ion-icon name="arrow-forward"></ion-icon>
+            </button>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Testimonials -->
+    <!-- ---------------------------------------------------------------- -->
+    <section id="testimonials" class="bg-[#252124] py-12">
+      <div class="flex max-w-[1440px] h-[60vh] mx-auto">
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Left Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="flex flex-col justify-center gap-6 w-[50%]">
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Header -->
+          <!-- ---------------------------------------------------------------- -->
+          <h2>Lorem ipsum</h2>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Text -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="about-text w-[80%] flex flex-col gap-6">
+            <p class="text-[#f1bd77]">
+              Lorem <strong>ipsum dolor</strong>, sit amet consectetur
+              adipisicing elit. Totam, libero officiis saepe, <br />
+              cumque maxime molestias
+              <strong>consequatur tempore</strong> exercitationem voluptatum
+              quod, <br />
+              non aliquam reprehenderit nesciunt <strong>adipisci!</strong>
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#f1bd77]">
+              <strong>Lorem ipsum</strong> dolor sit amet consectetur
+              adipisicing elit facere in nisi.Omnis qui quae <br />
+              ullam eaque iste perferendis exercitationem.
+            </p>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Button -->
+          <!-- ---------------------------------------------------------------- -->
+          <div>
+            <button
+              class="bg-[#de564b] text-[#f1bd77] flex justify-center items-center"
+            >
+              Get Quote
+              <ion-icon
+                name="arrow-forward-outline"
+                style="font-size: 18px"
+              ></ion-icon>
+            </button>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Right Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="w-[50%] flex flex-col justify-center items-center gap-12">
+          <div
+            class="w-[80%] bg-[#f1bd77] flex flex-col justify-center px-9 py-9 gap-3"
+          >
+            <!-- ---------------------------------------------------------------- -->
+            <div>
+              <ion-icon name="star" class="text-[#de564b]"></ion-icon>
+              <ion-icon name="star" class="text-[#de564b]"></ion-icon>
+              <ion-icon name="star" class="text-[#de564b]"></ion-icon>
+              <ion-icon name="star" class="text-[#de564b]"></ion-icon>
+              <ion-icon name="star" class="text-[#de564b]"></ion-icon>
+            </div>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit,
+              magnam autem laudantium velit eveniet error repellat molestiae
+              consectetur natus quia blanditiis qui nihil vero enim. Maiores
+              eius consequuntur quibusdam voluptates? Rem, omnis.
+            </p>
+            <!-- ---------------------------------------------------------------- -->
+            <div class="flex gap-3">
+              <div class="h-16 w-16 bg-black rounded-full"></div>
+              <div>
+                <h6 style="font-weight: 500">Lorem, ipsum.</h6>
+                <p class="text-[#252124]">Lorem</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+      </div>
+      <div
+        class="flex max-w-[1440px] mx-auto justify-between items-center my-12"
+      >
+        <div class="flex flex-col py-3 items-center">
+          <h2 class="text-[#f1bd77]">210+</h2>
+          <p class="text-[#f1bd77]">Lorem, ipsum dolor.</p>
+        </div>
+        <div class="flex flex-col py-3 items-center">
+          <h2 class="text-[#f1bd77]">410+</h2>
+          <p class="text-[#f1bd77]">Lorem, ipsum dolor.</p>
+        </div>
+        <div class="flex flex-col py-3 items-center">
+          <h2 class="text-[#f1bd77]">610+</h2>
+          <p class="text-[#f1bd77]">Lorem, ipsum dolor.</p>
+        </div>
+        <div class="flex flex-col py-3 items-center">
+          <h2 class="text-[#f1bd77]">1200+</h2>
+          <p class="text-[#f1bd77]">Lorem, ipsum dolor.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Traffic into Customers -->
+    <!-- ---------------------------------------------------------------- -->
+    <section>
+      <div class="flex flex-col mx-auto">
+        <div
+          class="h-[50vh] w-full flex flex-col items-center justify-center gap-10"
+        >
+          <p
+            class="text-5xl font-medium text-[#252124] text-center leading-normal"
+          >
+            Lorem ipsum dolor sit amet consectetur <br />
+            adipisicing elit. Asperiores.
+          </p>
+          <button class="bg-[#de564b] flex justify-center items-center">
+            Get Started
+            <ion-icon
+              name="arrow-forward-outline"
+              style="font-size: 18px"
+            ></ion-icon>
+          </button>
+        </div>
+
+        <div
+          class="bg-[#252124] py-10 h-[50vh] w-full flex justify-center items-center"
+        >
+          <div class="w-full max-w-[1440px] flex justify-center items-center">
+            <div class="w-[60%] flex flex-col gap-5">
+              <p class="text-5xl font-medium text-[#f1bd77] leading-normal">
+                "Lorem ipsum dolor sit, amet <br />
+                adipisicing elit. Impedit."
+              </p>
+              <small class="text-[#de564b]">
+                - Somebody Somebody, Sleek Role
+              </small>
+            </div>
+            <div class="grid place-items-center">
+              <div class="bg-[#de564b] h-[35vh] w-[35vh]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Blog -->
+    <!-- ---------------------------------------------------------------- -->
+    <section id="blog">
+      <div
+        class="flex flex-col max-w-[1440px] h-[100vh] mx-auto justify-center gap-20"
+      >
+        <!-- ---------------------------------------------------------------- -->
+        <h2 class="flex w-full justify-center py-6">Lorem, ipsum dolor.</h2>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- 3 Transparent Cards -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="grid grid-cols-3 gap-6">
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 border-gray-300">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-[360px] w-full bg-[#252124]"></div>
+
+            <!-- ---------------------------------------------------------------- -->
+            <div class="flex gap-3 max-h-fit">
+              <!-- ---------------------------------------------------------------- -->
+              <p
+                class="bg-[#252124] text-[#f1bd77] justify-center gap-3 px-3 max-h-fit"
+              >
+                Read More
+              </p>
+              <!-- ---------------------------------------------------------------- -->
+              <p
+                class="bg-[#252124] text-[#f1bd77] justify-center gap-3 px-3 max-h-fit"
+              >
+                Read More
+              </p>
+              <!-- ---------------------------------------------------------------- -->
+            </div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 border-gray-300">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-[360px] w-full bg-[#252124]"></div>
+
+            <!-- ---------------------------------------------------------------- -->
+            <div class="flex gap-3 max-h-fit">
+              <!-- ---------------------------------------------------------------- -->
+              <p
+                class="bg-[#252124] text-[#f1bd77] justify-center gap-3 px-3 max-h-fit"
+              >
+                Read More
+              </p>
+              <!-- ---------------------------------------------------------------- -->
+              <p
+                class="bg-[#252124] text-[#f1bd77] justify-center gap-3 px-3 max-h-fit"
+              >
+                Read More
+              </p>
+              <!-- ---------------------------------------------------------------- -->
+            </div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-3 border-gray-300">
+            <!-- ---------------------------------------------------------------- -->
+            <div class="h-[360px] w-full bg-[#252124]"></div>
+
+            <!-- ---------------------------------------------------------------- -->
+            <div class="flex gap-3 max-h-fit">
+              <!-- ---------------------------------------------------------------- -->
+              <p
+                class="bg-[#252124] text-[#f1bd77] justify-center gap-3 px-3 max-h-fit"
+              >
+                Read More
+              </p>
+              <!-- ---------------------------------------------------------------- -->
+              <p
+                class="bg-[#252124] text-[#f1bd77] justify-center gap-3 px-3 max-h-fit"
+              >
+                Read More
+              </p>
+              <!-- ---------------------------------------------------------------- -->
+            </div>
+            <!-- ---------------------------------------------------------------- -->
+            <h5 class="">Lorem ipsum</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <p class="text-[#252124]">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat,
+              ipsum provident! Sequi atque doloribus ratione accusantium?
+            </p>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+      </div>
+    </section>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Contact -->
+    <!-- ---------------------------------------------------------------- -->
+    <!-- ---------------------------------------------------------------- -->
+    <section id="contact" class="bg-[#252124] py-[100px]">
+      <div class="flex h-[80vh] max-w-[1440px] mx-auto">
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Left Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="flex flex-col justify-center gap-6 w-[50%]">
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Header -->
+          <!-- ---------------------------------------------------------------- -->
+          <h2>Lorem ipsum sit</h2>
+          <!-- ---------------------------------------------------------------- -->
+          <!-- Text -->
+          <!-- ---------------------------------------------------------------- -->
+          <p class="w-[80%] text-[#f1bd77]">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus
+            laboriosam atque nisi, commodi aperiam, molestias officia excepturi
+            consequatur ab nostrum.
+          </p>
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex items-center gap-2 text-xl">
+            <ion-icon name="location" class="text-[#de564b]"></ion-icon>
+            <p class="text-[#f1bd77]">Lorem ipsum dolor sit.</p>
+          </div>
+          <div class="flex items-center gap-2 text-xl">
+            <ion-icon name="mail" class="text-[#de564b]"></ion-icon>
+            <p class="text-[#f1bd77]">Lorem ipsum dolor sit.</p>
+          </div>
+          <div class="flex items-center gap-2 text-xl">
+            <ion-icon name="call" class="text-[#de564b]"></ion-icon>
+            <p class="text-[#f1bd77]">+233 24 567 8900</p>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- Right Sub-Section -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="flex flex-col justify-center items-center w-[50%]">
+          <form class="flex flex-col gap-5 w-[100%] px-9 py-12">
+            <div class="flex gap-6">
+              <input
+                class="w-full placeholder-[#f1bd77] text-[#f1bd77] outline outline-2 outline-red-500 bg-transparent"
+                style="border: none"
+                type="text"
+                name="firstname"
+                id="firstname"
+                placeholder="First Name"
+              />
+              <input
+                class="w-full placeholder-[#f1bd77] text-[#f1bd77] outline outline-2 outline-red-500 bg-transparent"
+                style="border: none"
+                type="text"
+                name="lastname"
+                id="lastname"
+                placeholder="Last Name"
+              />
+            </div>
+            <input
+              class="w-full placeholder-[#f1bd77] text-[#f1bd77] outline outline-2 outline-red-500 bg-transparent"
+              style="border: none"
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Email"
+            />
+
+            <textarea
+              class="w-full placeholder-[#f1bd77] text-[#f1bd77] outline outline-2 outline-red-500 bg-transparent"
+              style="border: none"
+              name="message"
+              id="message"
+              placeholder="Message"
+            ></textarea>
+            <button type="submit" id=""
+              class="bg-[#f1bd77] text-[#de564b] flex justify-center items-center w-fit ml-auto"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+      </div>
+    </section>
+    <!-- ---------------------------------------------------------------- -->
+    <!-- Footer -->
+    <!-- ---------------------------------------------------------------- -->
+    <footer class="h-[50vh] flex">
+      <!-- ---------------------------------------------------------------- -->
+      <div class="flex flex-col max-w-[1440px] mx-auto pt-16">
+        <!-- ---------------------------------------------------------------- -->
+        <!-- ---------------------------------------------------------------- -->
+        <div class="grid grid-cols-4 h-[80%]">
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-6 text-[#252124]">
+            <!-- Header -->
+            <!-- ---------------------------------------------------------------- -->
+            <h4 class="text-[#de564b]">Clerk</h4>
+            <!-- ---------------------------------------------------------------- -->
+            <!-- Text -->
+            <!-- ---------------------------------------------------------------- -->
+            <p class="w-[80%] text-[#252124]">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus
+              laboriosam atque nisi, commodi aperiam, molestias officia
+              excepturi consequatur ab nostrum.
+            </p>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-6 text-[#252124]">
+            <!-- Header -->
+            <!-- ---------------------------------------------------------------- -->
+            <h5>Lorem ipsum sit</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <div class="flex items-center gap-2 text-xl">
+              <ion-icon name="location" class="text-[#de564b]"></ion-icon>
+              <p class="text-[#252124]">Lorem ipsum dolor sit.</p>
+            </div>
+            <div class="flex items-center gap-2 text-xl">
+              <ion-icon name="mail" class="text-[#de564b]"></ion-icon>
+              <p class="text-[#252124]">Lorem ipsum dolor sit.</p>
+            </div>
+            <div class="flex items-center gap-2 text-xl">
+              <ion-icon name="call" class="text-[#de564b]"></ion-icon>
+              <p class="text-[#252124]">+233 24 567 8900</p>
+            </div>
+            <div class="flex items-center gap-2 text-xl">
+              <ion-icon name="time" class="text-[#de564b]"></ion-icon>
+              <p class="text-[#252124]">13:00 - 17:00</p>
+            </div>
+            <!-- ---------------------------------------------------------------- -->
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-6 text-[#252124]">
+            <!-- Header -->
+            <!-- ---------------------------------------------------------------- -->
+            <h5>Lorem ipsum sit</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <!-- Text -->
+            <!-- ---------------------------------------------------------------- -->
+            <div class="flex flex-col gap-3">
+              <a href="#home">Home</a>
+              <a href="#about">About</a>
+              <a href="#">FAQs</a>
+              <a href="#blog">Blog</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+          <!-- ---------------------------------------------------------------- -->
+          <div class="flex flex-col gap-6 text-[#252124]">
+            <!-- Header -->
+            <!-- ---------------------------------------------------------------- -->
+            <h5>Lorem ipsum sit</h5>
+            <!-- ---------------------------------------------------------------- -->
+            <!-- Text -->
+            <!-- ---------------------------------------------------------------- -->
+            <input
+              class="w-full placeholder-[#f1bd77] text-[#f1bd77] bg-[#252124]"
+              style="border: none"
+              type="email"
+              name=""
+              id=""
+              placeholder="Email"
+            />
+            <button class="bg-[#de564b] w-fit ml-auto">Submit</button>
+          </div>
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+        <!-- ---------------------------------------------------------------- -->
+        <div
+          class="h-[20%] border-t-2 border-[#de564b] pt-4 flex justify-between"
+        >
+          <p class="text-[#de564b]" style="font-weight: 500">
+            <i class="fa-solid fa-copyright" style="color: #de564b"></i>
+            2024 Clerk. All Rights Reserved.
+          </p>
+          <p style="font-weight: 500">
+            Follow Us
+            <i class="mx-1 fa-brands fa-facebook" style="color: #de564b"></i>
+            <i class="mx-1 fa-brands fa-instagram" style="color: #de564b"></i>
+            <i class="mx-1 fa-brands fa-whatsapp" style="color: #de564b"></i>
+            <i class="mx-1 fa-brands fa-youtube" style="color: #de564b"></i>
+          </p>
+        </div>
+        <!-- ---------------------------------------------------------------- -->
+      </div>
+      <!-- ---------------------------------------------------------------- -->
+      <!-- ---------------------------------------------------------------- -->
+    </footer>
+    <!-- ---------------------------------------------------------------- -->
+  </body>
+  <!-- ---------------------------------------------------------------- -->
+</html>
